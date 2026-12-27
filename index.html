@@ -73,7 +73,7 @@ nav {
 
 .nav-links {
   display:flex;
-  gap:23px;
+  gap:20px;
   list-style:none;
   flex-wrap:wrap;
 }
@@ -329,6 +329,43 @@ section {
   flex-wrap:wrap;
 }
 
+/* RESUME SECTION */
+
+.resume-box {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:25px;
+}
+
+.resume-description {
+  color:var(--muted);
+  margin-bottom:22px;
+}
+
+.resume-actions {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.resume-frame {
+  width:100%;
+  height:750px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:white;
+}
+
+.resume-note {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:15px;
+}
+
 footer {
   padding:25px;
   text-align:center;
@@ -377,6 +414,14 @@ footer {
   .section-title {
     font-size:30px;
   }
+
+  .resume-box {
+    padding:12px;
+  }
+
+  .resume-frame {
+    height:550px;
+  }
 }
 </style>
 </head>
@@ -394,6 +439,7 @@ footer {
       <li><a href="#projects">Projects</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#resume">Resume</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -402,6 +448,7 @@ footer {
 <main>
 
 <!-- HOME SECTION -->
+
 <section class="hero" id="home">
   <div class="container hero-content">
 
@@ -423,12 +470,8 @@ footer {
         Explore My Projects ↗
       </a>
 
-      <a href="resume.pdf" class="btn secondary" download>
-        Download My Resume ↓
-      </a>
-
-      <a href="resume.pdf" class="btn secondary" target="_blank" rel="noopener noreferrer">
-        View Resume ↗
+      <a href="#resume" class="btn secondary">
+        View My Resume ↓
       </a>
 
       <a href="#contact" class="btn secondary">
@@ -440,6 +483,7 @@ footer {
 </section>
 
 <!-- ABOUT SECTION -->
+
 <section id="about">
   <div class="container">
 
@@ -486,6 +530,7 @@ footer {
 </section>
 
 <!-- SKILLS SECTION -->
+
 <section id="skills">
   <div class="container">
 
@@ -538,6 +583,7 @@ footer {
 </section>
 
 <!-- PROJECTS SECTION -->
+
 <section id="projects">
   <div class="container">
 
@@ -643,6 +689,7 @@ footer {
 </section>
 
 <!-- EDUCATION SECTION -->
+
 <section id="education">
   <div class="container">
 
@@ -681,6 +728,7 @@ footer {
 </section>
 
 <!-- CERTIFICATIONS SECTION -->
+
 <section id="certifications">
   <div class="container">
 
@@ -712,7 +760,53 @@ footer {
   </div>
 </section>
 
+<!-- RESUME SECTION -->
+
+<section id="resume">
+  <div class="container">
+
+    <div class="section-label">My Professional Profile</div>
+
+    <h2 class="section-title">My Resume</h2>
+
+    <div class="resume-box">
+
+      <p class="resume-description">
+        Explore my academic background, technical skills,
+        projects and qualifications through my resume.
+      </p>
+
+      <div class="resume-actions">
+
+        <a href="resume.pdf" class="btn primary" download>
+          Download My Resume ↓
+        </a>
+
+        <a href="resume.pdf" class="btn secondary"
+           target="_blank" rel="noopener noreferrer">
+          Open Full Resume ↗
+        </a>
+
+      </div>
+
+      <iframe
+        class="resume-frame"
+        src="resume.pdf#toolbar=1&navpanes=0"
+        title="Adithi M R - Resume PDF"
+        loading="lazy">
+      </iframe>
+
+      <p class="resume-note">
+        If the PDF does not appear in your browser,
+        use the Open Full Resume button above.
+      </p>
+
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT SECTION -->
+
 <section id="contact">
   <div class="container">
 
@@ -731,7 +825,8 @@ footer {
 
       <div class="contact-links">
 
-        <a class="btn primary" href="mailto:adithimanoj10@gmail.com">
+        <a class="btn primary"
+           href="mailto:adithimanoj10@gmail.com">
           ✉ Email Me
         </a>
 
