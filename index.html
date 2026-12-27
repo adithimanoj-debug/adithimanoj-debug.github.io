@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adithi | Data Analytics Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #111c30;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 65px 10%;
+}
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin-bottom: 12px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    color: #cbd5e1;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    background: #0284c7;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 22px;
+    font-size: 28px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #17243a;
+    padding: 23px;
+    border-radius: 10px;
+    border: 1px solid #26364e;
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #cbd5e1;
+}
+
+.skills span {
+    display: inline-block;
+    background: #17243a;
+    padding: 10px 17px;
+    margin: 7px;
+    border-radius: 6px;
+    color: #7dd3fc;
+}
+
+section p {
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    background: #111c30;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+footer a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+    nav {
+        margin-top: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ADITHI.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm <span>Adithi M. R.</span></h1>
+    <h2>Data Analytics Student</h2>
+    <p>
+        I am an MSc Data Analytics student passionate about
+        transforming data into meaningful insights.
+        I enjoy working with Python, SQL, data visualization
+        and machine learning to solve real-world problems.
+    </p>
+    <div>
+        <a href="#projects" class="btn">Explore My Projects</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am currently pursuing an MSc in Data Analytics.
+        I have an interest in data analysis, machine learning,
+        statistical techniques and data visualization.
+        I enjoy learning new technologies and applying
+        analytical concepts to practical projects.
+        My goal is to grow as a Data Analyst and contribute
+        to data-driven decision making.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>MS Excel</span>
+        <span>Power BI</span>
+        <span>Tableau</span>
+        <span>Machine Learning</span>
+        <span>Data Cleaning</span>
+        <span>Data Visualization</span>
+        <span>Statistics</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <h3>WeatherGPT</h3>
+            <p>
+                A multilingual, voice-enabled weather intelligence
+                and decision-support platform using weather data
+                and AI/ML concepts.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Agricultural Price Prediction</h3>
+            <p>
+                A data analytics project focused on predicting
+                agricultural commodity prices using historical
+                market trends and time-series techniques.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Smart House Price Prediction</h3>
+            <p>
+                A machine learning project focused on predicting
+                house prices using property-related features
+                and analytical techniques.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <h3>Master of Science – Data Analytics</h3>
+        <p>Currently Pursuing</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: YOUR_EMAIL@gmail.com</p>
+    <p>
+        GitHub:
+        <a href="https://github.com/adithimanoj-debug"
+        target="_blank">Visit My GitHub</a>
+    </p>
+    <p>
+        LinkedIn:
+        <a href="YOUR_LINKEDIN_URL"
+        target="_blank">My LinkedIn Profile</a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Adithi M. R. | Data Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
