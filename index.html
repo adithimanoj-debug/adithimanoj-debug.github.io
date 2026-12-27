@@ -4,264 +4,309 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adithi | Data Analytics Portfolio</title>
-
+<title>Adithi M R | Data Analytics Portfolio</title>
+<meta name="description" content="Adithi M R - Data Analytics student, aspiring Data Analyst and Machine Learning enthusiast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+:root {
+  --bg:#090d19;
+  --panel:#11182a;
+  --text:#f4f6ff;
+  --muted:#a5afc5;
+  --accent:#9b8cff;
+  --cyan:#5dd9e8;
+  --border:rgba(255,255,255,.1);
 }
-
+* {margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
 body {
-    font-family: Arial, sans-serif;
-    background: #0b1120;
-    color: white;
-    line-height: 1.7;
+  background:var(--bg);color:var(--text);
+  font-family:'DM Sans',sans-serif;line-height:1.7;
 }
-
+a {color:inherit;text-decoration:none}
+.container {width:min(1100px,90%);margin:auto}
 header {
-    background: #111c30;
-    padding: 20px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+  position:sticky;top:0;z-index:10;
+  background:rgba(9,13,25,.92);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
 }
-
-.logo {
-    color: #38bdf8;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-}
-
-nav a:hover {
-    color: #38bdf8;
-}
-
-section {
-    padding: 65px 10%;
-}
-
+nav {min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo {font-family:'Space Grotesk';font-weight:700;font-size:22px}
+.logo span {color:var(--accent)}
+.nav-links {display:flex;gap:23px;list-style:none;flex-wrap:wrap}
+.nav-links a {font-size:13px;color:var(--muted)}
+.nav-links a:hover {color:var(--cyan)}
 .hero {
-    min-height: 430px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+  min-height:610px;display:flex;align-items:center;
+  background:radial-gradient(ellipse at 85% 30%,rgba(123,95,255,.2),transparent 42%);
 }
-
-.hero h1 {
-    font-size: 44px;
-    margin-bottom: 12px;
-}
-
-.hero h1 span {
-    color: #38bdf8;
-}
-
-.hero p {
-    color: #cbd5e1;
-    max-width: 650px;
-}
-
-.btn {
-    display: inline-block;
-    background: #0284c7;
-    color: white;
-    padding: 11px 22px;
-    border-radius: 6px;
-    text-decoration: none;
-    margin-top: 22px;
-}
-
-h2 {
-    color: #38bdf8;
-    margin-bottom: 22px;
-    font-size: 28px;
-}
-
-.card-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-    gap: 20px;
-}
-
+.hero-content {max-width:760px;padding:90px 0}
+.eyebrow {color:var(--cyan);font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+h1 {font-family:'Space Grotesk';font-size:clamp(42px,7vw,76px);line-height:1.12;margin:22px 0}
+h1 span {color:var(--accent)}
+.hero h2 {font-size:clamp(19px,3vw,25px);color:#d5d9ed;font-weight:500}
+.hero p {color:var(--muted);max-width:650px;margin:22px 0 30px}
+.buttons {display:flex;gap:13px;flex-wrap:wrap}
+.btn {padding:12px 22px;border-radius:9px;font-weight:700;font-size:14px;display:inline-block}
+.primary {background:var(--accent);color:#100d25}
+.secondary {border:1px solid var(--border)}
+.btn:hover {transform:translateY(-2px);transition:.2s}
+section {padding:85px 0}
+.section-label {color:var(--cyan);font-size:12px;letter-spacing:3px;font-weight:700;text-transform:uppercase}
+.section-title {font-family:'Space Grotesk';font-size:36px;margin:8px 0 32px}
+.about-text {color:var(--muted);max-width:850px;font-size:16px}
+.about-text p {margin-bottom:15px}
+.highlight {color:var(--text);font-weight:700}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .card {
-    background: #17243a;
-    padding: 23px;
-    border-radius: 10px;
-    border: 1px solid #26364e;
+  background:var(--panel);border:1px solid var(--border);
+  border-radius:15px;padding:25px;transition:.25s;
 }
-
-.card h3 {
-    color: #38bdf8;
-    margin-bottom: 10px;
+.card:hover {transform:translateY(-5px);border-color:var(--accent)}
+.card h3 {font-family:'Space Grotesk';font-size:19px;margin:12px 0}
+.card p {font-size:14px;color:var(--muted)}
+.card-icon {font-size:27px}
+.tags {display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tag {background:rgba(155,140,255,.12);color:#c5baff;padding:5px 10px;border-radius:20px;font-size:11px}
+.skills-grid {display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skill-card h3 {margin-bottom:13px;color:var(--cyan)}
+.skill-list {display:flex;gap:9px;flex-wrap:wrap}
+.skill-list span {background:#1b2440;padding:8px 13px;border-radius:7px;font-size:13px}
+.timeline {border-left:2px solid var(--accent);padding-left:24px;margin-left:8px}
+.timeline-item {position:relative;margin-bottom:28px}
+.timeline-item:before {
+ content:"";position:absolute;left:-32px;top:9px;
+ width:12px;height:12px;border-radius:50%;background:var(--cyan)
 }
-
-.card p {
-    color: #cbd5e1;
+.timeline-item h3 {font-size:18px}
+.timeline-item p {color:var(--muted);font-size:14px}
+.cert-list {display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.cert {padding:16px;background:var(--panel);border:1px solid var(--border);border-radius:10px;color:#d8def0}
+.contact-box {text-align:center;background:linear-gradient(135deg,#171b36,#11182a);border:1px solid var(--border);border-radius:18px;padding:45px 25px}
+.contact-box p {color:var(--muted);margin:12px 0 25px}
+.contact-links {display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer {padding:25px;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
+@media(max-width:800px) {
+ .grid {grid-template-columns:repeat(2,1fr)}
+ .nav-links {gap:11px}
+ .nav-links a {font-size:11px}
 }
-
-.skills span {
-    display: inline-block;
-    background: #17243a;
-    padding: 10px 17px;
-    margin: 7px;
-    border-radius: 6px;
-    color: #7dd3fc;
-}
-
-section p {
-    color: #cbd5e1;
-}
-
-footer {
-    text-align: center;
-    background: #111c30;
-    padding: 25px;
-    color: #cbd5e1;
-}
-
-footer a {
-    color: #38bdf8;
-    text-decoration: none;
-}
-
-@media(max-width:600px) {
-    .hero h1 {
-        font-size: 32px;
-    }
-    nav {
-        margin-top: 12px;
-    }
+@media(max-width:560px) {
+ nav {padding:14px 0;align-items:flex-start;flex-direction:column}
+ .nav-links {gap:12px}
+ .grid,.skills-grid,.cert-list {grid-template-columns:1fr}
+ .hero {min-height:530px}
+ section {padding:65px 0}
+ .section-title {font-size:30px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-    <div class="logo">ADITHI.</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
+  <nav class="container">
+    <a class="logo" href="#home">ADITHI<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 </header>
 
+<main>
 <section class="hero" id="home">
-    <h1>Hello, I'm <span>Adithi M. R.</span></h1>
-    <h2>Data Analytics Student</h2>
+  <div class="container hero-content">
+    <div class="eyebrow">Welcome to my portfolio</div>
+    <h1>Hi, I'm <span>Adithi M R</span></h1>
+    <h2>Aspiring Data Analyst | Data Science Enthusiast</h2>
     <p>
-        I am an MSc Data Analytics student passionate about
-        transforming data into meaningful insights.
-        I enjoy working with Python, SQL, data visualization
-        and machine learning to solve real-world problems.
+      Transforming raw data into meaningful insights and building
+      intelligent, data-driven solutions to real-world problems.
+      Passionate about Analytics, Machine Learning and Generative AI.
     </p>
-    <div>
-        <a href="#projects" class="btn">Explore My Projects</a>
+    <div class="buttons">
+      <a href="#projects" class="btn primary">Explore My Projects ↗</a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
     </div>
+  </div>
 </section>
 
 <section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am currently pursuing an MSc in Data Analytics.
-        I have an interest in data analysis, machine learning,
-        statistical techniques and data visualization.
-        I enjoy learning new technologies and applying
-        analytical concepts to practical projects.
-        My goal is to grow as a Data Analyst and contribute
-        to data-driven decision making.
-    </p>
+  <div class="container">
+    <div class="section-label">Get to know me</div>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-text">
+      <p>
+        Hi! I'm <span class="highlight">Adithi M R</span>, a postgraduate
+        Data Analytics student at Bharathiar University with a background
+        in Information Technology.
+      </p>
+      <p>
+        I am passionate about transforming raw data into meaningful
+        insights and developing data-driven solutions to real-world
+        problems. My interests include Data Analytics, Machine Learning,
+        Predictive Modelling, Business Intelligence and Generative AI.
+      </p>
+      <p>
+        I have hands-on project experience in building predictive
+        analytics pipelines, interactive Power BI dashboards, anomaly
+        detection systems and AI-powered applications. I enjoy working
+        with Python, SQL, R, Power BI and Scikit-learn to explore data,
+        identify patterns and support better decision-making.
+      </p>
+      <p>
+        I am continuously expanding my knowledge and looking for
+        opportunities to apply my analytical and technical skills to
+        solve challenging business problems.
+      </p>
+      <p class="highlight">
+        My goal is to turn data into insights, insights into decisions,
+        and ideas into impactful solutions.
+      </p>
+    </div>
+  </div>
 </section>
 
 <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>MS Excel</span>
-        <span>Power BI</span>
-        <span>Tableau</span>
-        <span>Machine Learning</span>
-        <span>Data Cleaning</span>
-        <span>Data Visualization</span>
-        <span>Statistics</span>
-        <span>Pandas</span>
-        <span>NumPy</span>
+  <div class="container">
+    <div class="section-label">What I work with</div>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="card skill-card">
+        <h3>Programming & Querying</h3>
+        <div class="skill-list"><span>Python</span><span>SQL</span><span>R</span></div>
+      </div>
+      <div class="card skill-card">
+        <h3>Data Analytics & BI</h3>
+        <div class="skill-list"><span>Data Analysis</span><span>Power BI</span><span>Data Visualization</span><span>Data Modelling</span></div>
+      </div>
+      <div class="card skill-card">
+        <h3>Machine Learning</h3>
+        <div class="skill-list"><span>Scikit-learn</span><span>Predictive Modelling</span><span>Anomaly Detection</span><span>Feature Engineering</span></div>
+      </div>
+      <div class="card skill-card">
+        <h3>Core Knowledge</h3>
+        <div class="skill-list"><span>DBMS</span><span>Generative AI</span><span>Large Language Models</span></div>
+      </div>
     </div>
+  </div>
 </section>
 
 <section id="projects">
-    <h2>My Projects</h2>
-    <div class="card-container">
-
-        <div class="card">
-            <h3>WeatherGPT</h3>
-            <p>
-                A multilingual, voice-enabled weather intelligence
-                and decision-support platform using weather data
-                and AI/ML concepts.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Agricultural Price Prediction</h3>
-            <p>
-                A data analytics project focused on predicting
-                agricultural commodity prices using historical
-                market trends and time-series techniques.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Smart House Price Prediction</h3>
-            <p>
-                A machine learning project focused on predicting
-                house prices using property-related features
-                and analytical techniques.
-            </p>
-        </div>
-
+  <div class="container">
+    <div class="section-label">What I've built</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="card-icon">🌦️</div>
+        <h3>WeatherGPT</h3>
+        <p>AI-powered conversational weather assistant that transforms real-time meteorological data into understandable forecasts and actionable advisories.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">GenAI</span><span class="tag">Weather API</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">📊</div>
+        <h3>Predictive Risk & Anomaly Analytics</h3>
+        <p>End-to-end behavioral feature engineering and machine learning risk-scoring pipeline with an interactive Power BI dashboard.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Power BI</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>EV Charging Station Optimizer</h3>
+        <p>Predictive maintenance and load-forecasting system designed to identify peak grid congestion, predict charger failures and monitor station uptime.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">ML</span><span class="tag">Power BI</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">👥</div>
+        <h3>Customer Churn Copilot</h3>
+        <p>Customer retention solution that scores at-risk customers and supports personalized win-back offers with revenue tracking.</p>
+        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">ML</span><span class="tag">GenAI</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">🏥</div>
+        <h3>Hospital OPD Recovery Engine</h3>
+        <p>Patient appointment no-show prediction and scheduling optimization project designed to support appointment recovery management.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Analytics</span></div>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔍</div>
+        <h3>Fraud Triage Project</h3>
+        <p>UPI and card transaction anomaly detection project using machine learning techniques to help identify potentially suspicious activity.</p>
+        <div class="tags"><span class="tag">Isolation Forest</span><span class="tag">Random Forest</span><span class="tag">Python</span></div>
+      </article>
     </div>
+  </div>
 </section>
 
 <section id="education">
-    <h2>Education</h2>
-    <div class="card">
-        <h3>Master of Science – Data Analytics</h3>
-        <p>Currently Pursuing</p>
+  <div class="container">
+    <div class="section-label">My academic background</div>
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>M.Sc. Data Analytics</h3>
+        <p>Bharathiar University | 2025 – 2027</p>
+        <p>Currently pursuing</p>
+      </div>
+      <div class="timeline-item">
+        <h3>B.Sc. Information Technology</h3>
+        <p>Nirmala College for Women | 2022 – 2025</p>
+        <p>CGPA: 8.58</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <p>PSGR Krishnammal Girls Higher Secondary School | 2021 – 2022</p>
+        <p>Percentage: 74%</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Secondary School Leaving Certificate (SSLC)</h3>
+        <p>National Model Matric Higher Secondary School | 2019 – 2020</p>
+        <p>Percentage: 96%</p>
+      </div>
     </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="container">
+    <div class="section-label">Continuous learning</div>
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-list">
+      <div class="cert">🏅 Data Analysis with Python – freeCodeCamp</div>
+      <div class="cert">🏅 SQL and Relational Database – IBM</div>
+      <div class="cert">🏅 Machine Learning with R – IBM</div>
+      <div class="cert">🏅 Power BI – Skill India</div>
+      <div class="cert">🏅 Data Visualization – Simplilearn</div>
+      <div class="cert">🏅 Generative AI – Simplilearn</div>
+      <div class="cert">🏅 Power BI Data Modelling – Simplilearn</div>
+      <div class="cert">🏅 SQL – Simplilearn</div>
+      <div class="cert">🏅 Database Management System – NPTEL (Jan–Mar 2025)</div>
+    </div>
+  </div>
 </section>
 
 <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: YOUR_EMAIL@gmail.com</p>
-    <p>
-        GitHub:
-        <a href="https://github.com/adithimanoj-debug"
-        target="_blank">Visit My GitHub</a>
-    </p>
-    <p>
-        LinkedIn:
-        <a href="YOUR_LINKEDIN_URL"
-        target="_blank">My LinkedIn Profile</a>
-    </p>
+  <div class="container">
+    <div class="contact-box">
+      <div class="section-label">Let's connect</div>
+      <h2 class="section-title">Have an opportunity or project in mind?</h2>
+      <p>I'm interested in connecting, learning and exploring opportunities in Data Analytics and related fields.</p>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:adithimanoj10@gmail.com">✉ Email Me</a>
+        <a class="btn secondary" href="https://linkedin.com/in/adithi10" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a class="btn secondary" href="https://github.com/adithimanoj-debug" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
 </section>
+</main>
 
 <footer>
-    <p>© 2026 Adithi M. R. | Data Analytics Portfolio</p>
+  <p>© 2026 Adithi M R | Data Analytics Portfolio</p>
+  <p>Designed with passion for data and technology.</p>
 </footer>
 
 </body>
