@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -95,8 +94,32 @@ nav {
 }
 
 .hero-content {
-  max-width:760px;
+  width:100%;
+  max-width:1100px;
   padding:90px 0;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 280px;
+  gap:48px;
+  align-items:center;
+}
+
+.hero-copy {
+  min-width:0;
+}
+
+.hero-profile {
+  display:block;
+  width:240px;
+  height:240px;
+  min-width:240px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:50%;
+  border:4px solid var(--cyan);
+  box-shadow:0 0 30px rgba(0,220,255,.25);
+  justify-self:center;
+  visibility:visible;
+  opacity:1;
 }
 
 .eyebrow {
@@ -376,6 +399,64 @@ footer {
   border-top:1px solid var(--border);
 }
 
+/* ADVANCED PROJECT SHOWCASE */
+
+#projects .grid {
+  align-items:stretch;
+  gap:22px;
+}
+
+#projects .card {
+  display:flex;
+  flex-direction:column;
+  min-height:100%;
+  padding:27px;
+  background:linear-gradient(145deg,var(--panel),rgba(155,140,255,.035));
+  box-shadow:0 8px 25px rgba(0,0,0,.12);
+}
+
+#projects .card h3 {
+  line-height:1.4;
+  min-height:52px;
+}
+
+#projects .card p {
+  line-height:1.8;
+  flex-grow:1;
+}
+
+#projects .card-icon {
+  display:inline-flex;
+  align-items:center;
+  width:fit-content;
+  padding:9px 13px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  background:rgba(155,140,255,.08);
+  font-size:15px;
+}
+
+#projects .tags {
+  margin-top:20px;
+  margin-bottom:22px;
+}
+
+#projects .tag {
+  border:1px solid rgba(155,140,255,.12);
+  padding:6px 11px;
+}
+
+#projects .buttons {
+  margin-top:auto;
+  gap:10px;
+}
+
+#projects .btn {
+  text-align:center;
+  padding:10px 15px;
+  font-size:13px;
+}
+
 @media(max-width:800px) {
   .grid {
     grid-template-columns:repeat(2,1fr);
@@ -387,6 +468,29 @@ footer {
 
   .nav-links a {
     font-size:11px;
+  }
+
+  #projects .grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:768px) {
+  .hero-content {
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .hero-profile {
+    grid-row:1;
+    width:180px;
+    height:180px;
+    min-width:180px;
+    margin:auto;
+  }
+
+  .hero-copy {
+    grid-row:2;
   }
 }
 
@@ -424,41 +528,13 @@ footer {
   .resume-frame {
     height:550px;
   }
-}
 
-.hero-content {
-  width: 100%;
-  max-width: 1100px;
-  padding: 90px 0;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 280px;
-  gap: 48px;
-  align-items: center;
-}
-
-.hero-profile {
-  width: 240px;
-  height: 240px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid var(--cyan);
-  box-shadow: 0 0 30px rgba(0,220,255,.25);
-  justify-self: center;
-}
-
-@media(max-width:768px) {
-  .hero-content {
-    grid-template-columns: 1fr;
-    gap: 25px;
+  #projects .grid {
+    grid-template-columns:1fr;
   }
-  .hero-profile {
-    grid-row: 1;
-    width: 180px;
-    height: 180px;
-    margin: auto;
-  }
-  .hero-copy {
-    grid-row: 2;
+
+  #projects .card {
+    padding:22px;
   }
 }
 </style>
@@ -489,37 +565,33 @@ footer {
 
 <section class="hero" id="home">
   <div class="container hero-content">
+
     <div class="hero-copy">
-    <div class="eyebrow">Welcome to my portfolio</div>
+      <div class="eyebrow">Welcome to my portfolio</div>
 
-    <h1>Hi, I'm <span>Adithi M R</span></h1>
+      <h1>Hi, I'm <span>Adithi M R</span></h1>
 
-    <h2>Aspiring Data Analyst | Data Science Enthusiast</h2>
+      <h2>Aspiring Data Analyst | Data Science Enthusiast</h2>
 
-    <p>
-      Transforming raw data into meaningful insights and building
-      intelligent, data-driven solutions to real-world problems.
-      Passionate about Analytics, Machine Learning and Generative AI.
-    </p>
+      <p>
+        Transforming raw data into meaningful insights and building
+        intelligent, data-driven solutions to real-world problems.
+        Passionate about Analytics, Machine Learning and Generative AI.
+      </p>
 
-    <div class="buttons">
-
-      <a href="#projects" class="btn primary">
-        Explore My Projects
-      </a>
-
-      <a href="#resume" class="btn secondary">
-        View My Resume
-      </a>
-
-      <a href="#contact" class="btn secondary">
-        Contact Me
-      </a>
-
+      <div class="buttons">
+        <a href="#projects" class="btn primary">Explore My Projects</a>
+        <a href="#resume" class="btn secondary">View My Resume</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
     </div>
-  </div>
 
-  <img src="images/profile.jpg" alt="Adithi M R profile picture" class="hero-profile">
+    <img
+      src="https://adithimanoj-debug.github.io/images/profile.jpg"
+      alt="Adithi M R profile picture"
+      class="hero-profile"
+      loading="eager"
+    >
 
   </div>
 </section>
@@ -530,7 +602,6 @@ footer {
   <div class="container">
 
     <div class="section-label">Get to know me</div>
-
     <h2 class="section-title">About Me</h2>
 
     <div class="about-text">
@@ -577,7 +648,6 @@ footer {
   <div class="container">
 
     <div class="section-label">What I work with</div>
-
     <h2 class="section-title">Technical Skills</h2>
 
     <div class="skills-grid">
@@ -630,7 +700,6 @@ footer {
   <div class="container">
 
     <div class="section-label">What I've built</div>
-
     <h2 class="section-title">Featured Projects</h2>
 
     <div class="grid">
@@ -656,56 +725,46 @@ footer {
           <span class="tag">Open-Meteo</span>
         </div>
 
-        <!-- WEATHERGPT BUTTONS -->
-
         <div class="buttons" style="margin-top:20px;">
-
-          <a
-            class="btn primary"
-            href="https://weathergpt-api-wl1m.onrender.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn primary"
+             href="https://weathergpt-api-wl1m.onrender.com/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
 
-          <a
-            class="btn secondary"
-            href="https://github.com/adithimanoj-debug/WeatherGPT"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn secondary"
+             href="https://github.com/adithimanoj-debug/WeatherGPT"
+             target="_blank" rel="noopener noreferrer">
             View Source
           </a>
-
         </div>
       </article>
+
+      <!-- PREDICTIVE RISK PROJECT -->
 
       <article class="card">
         <div class="card-icon">Analytics</div>
         <h3>Predictive Risk & Anomaly Analytics</h3>
+
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn secondary"
-            href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn secondary"
+             href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
+             target="_blank" rel="noopener noreferrer">
             GitHub Repository
           </a>
-          <a
-            class="btn"
-            href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+
+          <a class="btn"
+             href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
+
         <p>
           End-to-end behavioral feature engineering and machine learning
           risk-scoring pipeline with an interactive Power BI dashboard.
         </p>
+
         <div class="tags">
           <span class="tag">SQL</span>
           <span class="tag">Python</span>
@@ -714,32 +773,32 @@ footer {
         </div>
       </article>
 
+      <!-- EV CHARGING PROJECT -->
+
       <article class="card">
         <div class="card-icon">EV</div>
         <h3>EV Charging Station Optimizer</h3>
+
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn secondary"
-            href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn secondary"
+             href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
+             target="_blank" rel="noopener noreferrer">
             GitHub Repository
           </a>
-          <a
-            class="btn"
-            href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+
+          <a class="btn"
+             href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
+
         <p>
           Predictive maintenance and load-forecasting system designed
           to identify peak grid congestion, predict charger failures
           and monitor station uptime.
         </p>
+
         <div class="tags">
           <span class="tag">SQL</span>
           <span class="tag">Python</span>
@@ -748,36 +807,39 @@ footer {
         </div>
       </article>
 
+      <!-- CUSTOMER CHURN PROJECT -->
+
       <article class="card">
         <div class="card-icon">AI</div>
         <h3>Customer Churn Copilot</h3>
+
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn secondary"
-            href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn secondary"
+             href="https://github.com/adithimanoj-debug/Customer-Churn-Copilot"
+             target="_blank" rel="noopener noreferrer">
             GitHub Repository
           </a>
-          <a
-            class="btn"
-            href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+
+          <a class="btn"
+             href="https://customer-churn-copilot.vercel.app/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
+
         <p>
-          Customer retention solution that scores at-risk customers
-          and supports personalized win-back offers with revenue tracking.
+          AI-powered customer churn analytics platform that identifies
+          customers at risk of leaving, provides machine learning-based
+          churn predictions, and presents interactive dashboards for
+          customer retention insights.
         </p>
+
         <div class="tags">
-          <span class="tag">SQL</span>
           <span class="tag">Python</span>
-          <span class="tag">ML</span>
-          <span class="tag">GenAI</span>
+          <span class="tag">React</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">Machine Learning</span>
+          <span class="tag">Pandas</span>
         </div>
       </article>
 
@@ -801,21 +863,18 @@ footer {
         </div>
 
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn primary"
-            href="https://potatoprice-prediction-czh8hbtccb5je8vmu7jmlf.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn primary"
+             href="https://potatoprice-prediction-czh8hbtccb5je8vmu7jmlf.streamlit.app/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
       </article>
+
       <!-- HOSPITAL OPD PROJECT -->
 
       <article class="card">
         <div class="card-icon">OPD</div>
-
         <h3>Hospital OPD Recovery Engine</h3>
 
         <p>
@@ -831,47 +890,45 @@ footer {
         </div>
 
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn primary"
-            href="https://github.com/adithimanoj-debug/Hospital-OPD-Recovery-Engine"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn primary"
+             href="https://github.com/adithimanoj-debug/Hospital-OPD-Recovery-Engine"
+             target="_blank" rel="noopener noreferrer">
             View on GitHub
           </a>
         </div>
       </article>
 
+      <!-- FRAUD TRIAGE PROJECT -->
+
       <article class="card">
         <div class="card-icon">ML</div>
         <h3>Fraud Triage Project</h3>
+
         <div class="buttons" style="margin-top:20px;">
-          <a
-            class="btn secondary"
-            href="https://github.com/adithimanoj-debug/EV-Charging-Station-Optimizer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a class="btn secondary"
+             href="https://github.com/adithimanoj-debug/Fraud-Triage-Project"
+             target="_blank" rel="noopener noreferrer">
             GitHub Repository
           </a>
-          <a
-            class="btn"
-            href="https://ev-charging-station-optimizer-wn6sqmzxkxfijjqkufzr7p.streamlit.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+
+          <a class="btn"
+             href="https://fraud-triage-project.streamlit.app/"
+             target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
+
         <p>
-          UPI and card transaction anomaly detection project using
-          machine learning techniques to help identify potentially
-          suspicious activity.
+          Machine learning-based fraud detection and transaction triage
+          application that uses Random Forest and Isolation Forest to
+          flag potentially suspicious UPI and card transactions.
         </p>
+
         <div class="tags">
           <span class="tag">Isolation Forest</span>
           <span class="tag">Random Forest</span>
           <span class="tag">Python</span>
+          <span class="tag">Streamlit</span>
         </div>
       </article>
 
@@ -885,7 +942,6 @@ footer {
   <div class="container">
 
     <div class="section-label">My academic background</div>
-
     <h2 class="section-title">Education</h2>
 
     <div class="timeline">
@@ -931,55 +987,73 @@ footer {
       <div class="cert">
         <h3>Data Analysis Certificate</h3>
         <p>Professional Certification</p>
-        <a href="certificates/Adithi%20MR%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/Adithi%20MR%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Data Visualization</h3>
         <p>Simplilearn</p>
-        <a href="certificates/dv%20simplilearn%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/dv%20simplilearn%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Machine Learning</h3>
         <p>IBM</p>
-        <a href="certificates/ml%20ibm%20certificare.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/ml%20ibm%20certificare.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Database Management System</h3>
         <p>NPTEL</p>
-        <a href="certificates/nptel%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/nptel%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Power BI</h3>
         <p>Skill India</p>
-        <a href="certificates/powerbi%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/powerbi%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Power BI Data Modelling</h3>
         <p>Simplilearn</p>
-        <a href="certificates/powerbi%20simplilearn.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/powerbi%20simplilearn.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>Python Programming</h3>
         <p>Python Certificate</p>
-        <a href="certificates/python%20certificate.jpeg" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/python%20certificate.jpeg"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>SQL</h3>
         <p>Simplilearn</p>
-        <a href="certificates/simplilearn%20sql%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/simplilearn%20sql%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
       <div class="cert">
         <h3>SQL and Relational Database</h3>
         <p>IBM</p>
-        <a href="certificates/sql%20ibm%20certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn secondary">View Certificate</a>
+        <a href="certificates/sql%20ibm%20certificate.pdf"
+           target="_blank" rel="noopener noreferrer"
+           class="btn secondary">View Certificate</a>
       </div>
 
     </div>
@@ -992,7 +1066,6 @@ footer {
   <div class="container">
 
     <div class="section-label">My Professional Profile</div>
-
     <h2 class="section-title">My Resume</h2>
 
     <div class="resume-box">
@@ -1053,20 +1126,18 @@ footer {
 
         <a class="btn primary"
            href="mailto:adithimanoj10@gmail.com">
-           Email Me
+          Email Me
         </a>
 
         <a class="btn secondary"
            href="https://linkedin.com/in/adithi10"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           LinkedIn
         </a>
 
         <a class="btn secondary"
            href="https://github.com/adithimanoj-debug"
-           target="_blank"
-           rel="noopener noreferrer">
+           target="_blank" rel="noopener noreferrer">
           GitHub
         </a>
 
@@ -1084,82 +1155,3 @@ footer {
 
 </body>
 </html>
-
-
-
-
-/* ADVANCED PROJECT SHOWCASE */
-#projects .grid {
-  align-items:stretch;
-  gap:22px;
-}
-
-#projects .card {
-  display:flex;
-  flex-direction:column;
-  min-height:100%;
-  padding:27px;
-  background:linear-gradient(145deg, var(--panel), rgba(155,140,255,.035));
-  box-shadow:0 8px 25px rgba(0,0,0,.12);
-}
-
-#projects .card h3 {
-  line-height:1.4;
-  min-height:52px;
-}
-
-#projects .card p {
-  line-height:1.8;
-  flex-grow:1;
-}
-
-#projects .card-icon {
-  display:inline-flex;
-  align-items:center;
-  width:fit-content;
-  padding:9px 13px;
-  border:1px solid var(--border);
-  border-radius:10px;
-  background:rgba(155,140,255,.08);
-  font-size:15px;
-}
-
-#projects .tags {
-  margin-top:20px;
-  margin-bottom:22px;
-}
-
-#projects .tag {
-  border:1px solid rgba(155,140,255,.12);
-  padding:6px 11px;
-}
-
-#projects .buttons {
-  margin-top:auto;
-  gap:10px;
-}
-
-#projects .btn {
-  text-align:center;
-  padding:10px 15px;
-  font-size:13px;
-}
-
-@media(max-width:800px) {
-  #projects .grid {
-    grid-template-columns:repeat(2,1fr);
-  }
-}
-
-@media(max-width:600px) {
-  #projects .grid {
-    grid-template-columns:1fr;
-  }
-
-  #projects .card {
-    padding:22px;
-  }
-}
-
-
-
